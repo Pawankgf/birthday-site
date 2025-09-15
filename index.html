@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #ffb6c1, #ffcce0);
+      height: 100vh;
+      text-align: center;
+    }
+    .message {margin-top: 180px;display:inline-block;background:rgba(255,255,255,0.6);padding:20px 30px;border-radius:20px;font-size:15px;color:#4a0066;cursor:pointer;}
+    .hidden {display:none;}
+    .btn {display:inline-block;margin:20px auto;padding:12px 30px;font-size:18px;color:white;background:linear-gradient(90deg,#ff6ec4,#7873f5);border:none;border-radius:25px;cursor:pointer;}
+  </style>
+</head>
+<body>
+  <div class="message" id="firstMessage">✨ I have something for you... 🌟</div>
+  <div class="hidden" id="secondSection">
+    <div class="message">It's a special day for you... 🥳</div><br>
+    <button class="btn" onclick="goNext()">✨ Enter your Day 💖</button>
+  </div>
+  <script>
+    document.getElementById("firstMessage").addEventListener("click", function() {
+      document.getElementById("firstMessage").style.display = "none";
+      document.getElementById("secondSection").style.display = "block";
+    });
+    function goNext() {window.location.href = "birthday.html";}
+  </script>
+</body>
+</html>
